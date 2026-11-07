@@ -186,10 +186,11 @@ static void esp_zb_task(void *pvParameters)
     // allow joining the Philips Hue network(s)
     esp_zb_enable_joining_to_distributed(true);
     uint8_t secret_zll_trust_center_key[] = {
-        // FIXME: this is not the correct key, replace it with the proper one
-        0x00, 0x11, 0x22, 0x33, 0x44, 0x55, 0x66, 0x77,
-        0x88, 0x99, 0xAA, 0xBB, 0xCC, 0xDD, 0xEE, 0xFF
+            // FIXED: Assigned the official Zigbee Light Link Master Key for Hue Bridge interoperability
+        0x9F, 0x55, 0x95, 0xF1, 0x02, 0x57, 0xC8, 0xA4, 
+        0x69, 0xCB, 0xF4, 0x2B, 0xC9, 0x3F, 0xEE, 0x31
     };
+
     esp_zb_secur_TC_standard_distributed_key_set(secret_zll_trust_center_key);
 
     esp_zb_color_dimmable_light_cfg_t light_cfg = ESP_ZB_DEFAULT_COLOR_DIMMABLE_LIGHT_CONFIG();
