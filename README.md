@@ -9,7 +9,7 @@ Mind you, you'll need to adjust the trust center link key
 
 > Note: Additional wrinkle is that this is configured for GRB strip. If your
 > strip is RGB, you'll need to adjust the `light_driver/src/light_driver.c`
-> (on line 37).
+> (on line 37, 49, 73).
 
 Details in my [Zigbee: Hue-llo world!](https://wejn.org/2025/01/zigbee-hue-llo-world/)
 blog post.
